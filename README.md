@@ -25,4 +25,4 @@ Needs a JDK 17 and an Android SDK with build-tools 34 and platform 34. No Gradle
 
 It compiles resources with aapt2, Java with javac, dexes with d8 and signs with `apksigner`. The signing key is expected at `../keystore.jks` (alias `shokr`); keep the same key for future builds so updates install over the old app.
 
-The full source is in `shokr-browser-src.zip` in this repository, and in the release assets.
+The full source is in `shokr-browser-src.zip` in this repository.
