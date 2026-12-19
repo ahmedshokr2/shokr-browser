@@ -11,7 +11,7 @@ A Chrome-style browser for Android, built on the system WebView. No engine of it
 - Back, forward, reload, home, and a page progress bar.
 - Bookmarks and history, stored on the device in SQLite.
 - Downloads list (files go to the phone's Downloads folder).
-- Incognito tabs: no cache, no form saving, cookies off while they are open, wiped when the last one closes.
+- Private tabs: pages opened there are not added to history, form data is not saved, and cookies are blocked while the tab is open. It is not an isolated session: private tabs run on the same profile as your normal tabs, so sites can still see what they already stored on the device.
 - Three-dot menu: find in page, share, desktop site, dark theme.
 - Dark theme follows the system or can be forced.
 
