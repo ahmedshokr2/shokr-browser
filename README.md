@@ -2,7 +2,7 @@
 
 A Chrome-style browser for Android, built on the system WebView. No engine of its own: it drives Android's WebView, so it stays small (about 100 KB) and uses the WebView your phone already keeps up to date.
 
-**Install:** download `shokr-browser-1.0.apk` from [Releases](https://github.com/ahmedshokr2/shokr-browser/releases/latest) and open it on the phone. Android will ask you to allow installing from this source.
+**Install:** download `shokr-browser-1.1.apk` from [Releases](https://github.com/ahmedshokr2/shokr-browser/releases/latest) and open it on the phone. Android will ask you to allow installing from this source.
 
 ## What it does
 
